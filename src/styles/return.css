@@ -1,0 +1,148 @@
+/* Container layout */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding-left: 240px; /* matches sidebar width */
+}
+
+.content {
+  padding: 24px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Headings */
+.content h2,
+.content h3 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Form controls */
+.form-select,
+.form-control {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: #0077cc;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 119, 204, 0.1);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: 500;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+.btn-success {
+  background-color: #28a745;
+  color: #fff;
+  font-weight: 500;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-outline-primary {
+  border: 1px solid #0077cc;
+  color: #0077cc;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #fff;
+  transition: background 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #e6f0ff;
+}
+
+/* Alert messages */
+.alert-info {
+  font-size: 14px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #e7f3fe;
+  color: #31708f;
+  border: 1px solid #bce8f1;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.table th,
+.table td {
+  padding: 10px 14px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #f1f3f5;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Pagination */
+.d-flex.justify-content-between {
+  margin-top: 20px;
+  align-items: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .main-content {
+    padding-left: 0;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  .form-select,
+  .form-control {
+    font-size: 13px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,143 @@
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Section titles */
+h2, h4, h5 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Marquee alert */
+.alert-warning {
+  background-color: #fff8e1;
+  border: 1px solid #ffe58f;
+  color: #856404;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.table th,
+.table td {
+  padding: 10px 14px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+}
+
+.table th {
+  background-color: #f1f3f5;
+  font-weight: 600;
+}
+
+.table-striped tbody tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.text-danger {
+  color: #dc3545;
+}
+
+.text-warning {
+  color: #ffc107;
+}
+
+.fw-bold {
+  font-weight: 600;
+}
+
+/* Export button */
+.btn-outline-secondary {
+  border-color: #ccc;
+  color: #333;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #e9ecef;
+}
+
+/* SMS button */
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Expiry update card */
+.card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-select,
+.form-control {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: #0077cc;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 119, 204, 0.1);
+}
+
+/* Toast styling */
+.toast {
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.toast-body {
+  font-weight: 500;
+}
+
+.btn-close-white {
+  filter: invert(1);
+}
+.toast.show {
+  animation: fadeInToast 0.3s ease-in-out;
+}
+
+@keyframes fadeInToast {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .row.g-2 {
+    flex-direction: column;
+  }
+
+  .col-md-4 {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+}

@@ -1,0 +1,148 @@
+/* Page container */
+.products-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Heading */
+.products-page h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+/* Search and filter bar */
+.search-filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.search-filter-container input,
+.search-filter-container select {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.search-filter-container input:focus,
+.search-filter-container select:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+/* Add product button */
+.add-product-btn {
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: 500;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-product-btn:hover {
+  background-color: #005fa3;
+}
+
+/* Table styling */
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.products-table th,
+.products-table td {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #dee2e6;
+  text-align: left;
+}
+
+.products-table th {
+  background-color: #343a40;
+  color: #fff;
+  font-weight: 600;
+}
+
+.products-table input {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Low stock highlight */
+.low-stock {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+/* Pagination */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.pagination-container button {
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pagination-container button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination-container span {
+  font-size: 14px;
+  font-weight: 500;
+}
+.products-page {
+  animation: fadeInProducts 0.4s ease-in-out;
+}
+
+@keyframes fadeInProducts {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+  .search-filter-container {
+    flex-direction: column;
+  }
+
+  .products-table th,
+  .products-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .add-product-btn {
+    width: 100%;
+  }
+
+  .pagination-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
